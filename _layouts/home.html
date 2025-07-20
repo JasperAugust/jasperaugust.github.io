@@ -1,15 +1,23 @@
 ---
 layout: default
 ---
-<header>
-  <h1>{{ site.title }}</h1>
-  {%-if site.theme_config.show_description-%}
-    <p>{{ site.description }}</p>
+<div class="main-container">
+  {%-if site.profile_picture-%}
+    <img src="{{ site.profile_picture | relative_url }}" alt="Profile Picture" class="profile-picture">
   {%-endif-%}
-</header>
+  
+  <div class="content-container">
+    <header>
+      <h1>{{ site.title }}</h1>
+      {%-if site.theme_config.show_description-%}
+        <p>{{ site.description }}</p>
+      {%-endif-%}
+    </header>
 
-{%-include menu_item.html collection=site.data.menu.initial-%}
+    {%-include menu_item.html collection=site.data.menu.initial-%}
 
-{{ content }}
+    {{ content }}
 
-{%-include menu_item.html collection=site.data.menu.secondary-%}
+    {%-include menu_item.html collection=site.data.menu.secondary-%}
+  </div>
+</div>

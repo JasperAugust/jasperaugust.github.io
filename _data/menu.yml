@@ -11,23 +11,10 @@ initial:
       - title: "T7 phage display high-throughput oligo designer"
         url: https://phages.streamlit.app/oligonucleotide-generator
       - title: ...rest coming soon
-  # - title: all posts
-  #   post_list:
-  #     limit: 5
-
-  #     show_more: true
-  #     show_more_text: See archive...
-  #     show_more_url: archive.html
-
-  # - title: posts by category
-  #   post_list:
-  #     category: example2
-  #     show_more: true
-  #     show_more_text: See more posts...
-  #     show_more_url: example2-archive.html
+ 
 
 secondary:
-  - title: "Socials:"
+  - title: "Socials (always open to chat!)"
     entries:
       - title: LinkedIn
         url: https://linkedin.com/in/jaspertootsi 
