@@ -6,8 +6,8 @@ initial:
     entries:
       - title: "Conditional flow-matching model pipeline for targeting peptide design"
         url: https://github.com/jasperaugust/ppflow
-      - title: "DNA/Peptide sequencing data analyzer for high-throughput phage display screening"
-        url: https://phages.streamlit.app/phage-sequencing
+      - title: "DNA/RNA/Peptide sequencing data analyzer for high-throughput screening"
+        url: https://app.jaspertootsi.com/ 
       - title: "T7 phage display high-throughput oligo designer"
         url: https://phages.streamlit.app/oligonucleotide-generator
       - title: ...rest coming soon
