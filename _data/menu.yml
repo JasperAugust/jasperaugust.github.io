@@ -10,6 +10,8 @@ initial:
         url: https://app.jaspertootsi.com/ 
       - title: "T7 phage display high-throughput oligo designer"
         url: https://phages.streamlit.app/oligonucleotide-generator
+      - title: Aurelia – Finance/accounting automation for SMEs; Raised $3.3M seed round
+        url: https://techcrunch.com/2021/09/06/financial-automation-startup-aurelia-raises-3m-seed-round-led-by-blossom-capital/
       - title: ...rest coming soon
  
 
