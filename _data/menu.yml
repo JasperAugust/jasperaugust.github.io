@@ -2,6 +2,10 @@
 # https://github.com/riggraz/no-style-please#customize-the-menu
 
 initial:
+  - title: Currently 
+    entries:
+      - title: "Working in Soh's Lab at Stanford, developing aptamer-based biosensors for in vivo monitoring"
+        url: https://sohlab.stanford.edu/
   - title: Previous projects
     entries:
       - title: "Conditional flow-matching model pipeline for targeting peptide design"
@@ -12,7 +16,6 @@ initial:
         url: https://phages.streamlit.app/oligonucleotide-generator
       - title: Aurelia – Finance/accounting automation for SMEs; Raised $3.3M seed round
         url: https://techcrunch.com/2021/09/06/financial-automation-startup-aurelia-raises-3m-seed-round-led-by-blossom-capital/
-      - title: ...rest coming soon
  
 
 secondary:
